@@ -263,7 +263,7 @@ administration.html
     </div>
 
     <div class="food">
-        <img src="images/assistantchef.jpg" alt="Peter Parker">
+        <img src="images/assistantChef.jpg" alt="Peter Parker">
         <h3>Peter Parker</h3>
         <p>Assistant Chef</p>
     </div>
